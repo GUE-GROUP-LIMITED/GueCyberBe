@@ -2,6 +2,17 @@
 
 This repository contains a React + Vite website adapted for Gue Cyber — a cyber security company focused on Digital Transformation, MSME Support, and Infrastructure & Technology. The site is based on a minimal React + Vite template and customised for the company's cyber services and messaging.
 
+## Booking enquiries
+
+The contact and assessment forms call the `create-booking-and-calendar` Supabase Edge Function. Pushing the website
+does not deploy the function. Deploy it separately to the intended Supabase project, for example with
+`supabase functions deploy create-booking-and-calendar` from this directory after linking the project.
+
+The function reports success only if SMTP accepts the notification or the request is saved in `booking_requests`.
+Configure and verify the booking table and SMTP secrets in Supabase; email is disabled unless `ENABLE_BOOKING_SMTP`
+is set to `true`. If relying on database storage, arrange for the team to monitor saved requests. Check function logs
+for failed delivery or persistence, and verify an end-to-end enquiry in the production environment before launch.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh

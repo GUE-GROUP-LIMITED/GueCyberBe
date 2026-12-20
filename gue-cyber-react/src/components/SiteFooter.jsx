@@ -12,7 +12,7 @@ export default function SiteFooter() {
             </span>
             <span className="brand-name">Gue<span>Cyber</span></span>
           </a>
-          <p>IT consultancy and technology services for individuals and organisations worldwide. Software development, IT support, security awareness, and the GueInsight platform.</p>
+          <p>AI model and agent services, software development, IT consultancy, and security awareness for clients worldwide.</p>
           <p style={{fontSize:'0.78rem', opacity:0.65, marginTop:'8px'}}>Company address: 1 McElwain Terrace · Newbridge · Co. Kildare · W12 C434 · Ireland</p>
           <p style={{fontSize:'0.78rem', opacity:0.65, marginTop:'8px'}}>Belgian contact: Doorniksesteenweg 3 bus B101 · 8580 Avelgem · BE · info@guecyber.com</p>
         </div>
@@ -20,6 +20,8 @@ export default function SiteFooter() {
         <div className="footer-links">
           <h4>SERVICES</h4>
           <ul>
+            <li><a href="/services">AI Models &amp; Agents</a></li>
+            <li><a href="/services">AI Evaluation &amp; Safety</a></li>
             <li><a href="/services">IT Consultancy</a></li>
             <li><a href="/services">Software Development</a></li>
             <li><a href="/services">Software Testing &amp; QA</a></li>

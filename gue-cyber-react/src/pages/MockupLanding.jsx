@@ -9,12 +9,13 @@ export default function MockupLanding() {
         <div className="hero-content">
           <div className="hero-badge">Gue Cyber Limited · Technology Without Borders</div>
           <h1>
-            <span className="hero-line">Your Cybersecurity</span>
+            <span className="hero-line">AI, Software &amp;</span>
+            <span className="hero-line">Cybersecurity</span>
             <span className="hero-line">Partner <em>Worldwide</em></span>
           </h1>
           <p className="hero-sub">
-            We help organisations and individuals with IT support, software development, and technology consultancy,
-            bringing security awareness and practical digital solutions to every engagement.
+            We help organisations train, evaluate, and deploy AI models and agents, alongside software development,
+            IT consultancy, and practical security support.
           </p>
           <div className="hero-nis2">
             ℹ️ <strong>NIS2 &amp; GDPR awareness matters.</strong> We can help your team understand the basics and point you to the
@@ -25,6 +26,7 @@ export default function MockupLanding() {
               <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z" /></svg>
               Book a Free Assessment
             </a>
+            <a href="/services" className="btn-ghost">Explore AI Services →</a>
             <a href="#gueinsight" className="btn-ghost">See GueInsight →</a>
           </div>
         </div>
@@ -37,7 +39,7 @@ export default function MockupLanding() {
         </div>
         <div className="trust-item">
           <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" /></svg>
-          Practical security awareness
+          AI models, agents &amp; safety
         </div>
         <div className="trust-item">
           <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z" /><path d="M12 14l6.16-3.422A12.083 12.083 0 0121 13c0 6.075-4.925 11-11 11S1 19.075 1 13c0-.65.062-1.285.18-1.9L12 14z" /></svg>
@@ -51,9 +53,21 @@ export default function MockupLanding() {
 
       <section id="services" className="services-bg">
         <div className="section-label">// What We Do</div>
-        <div className="section-title">IT &amp; Technology Services<br />Built for Your Organisation</div>
-        <p className="section-sub">From IT support and software development to testing, cloud setup, and security awareness — practical technology services for organisations and individuals worldwide.</p>
+        <div className="section-title">AI &amp; Technology Services<br />Built for Your Organisation</div>
+        <p className="section-sub">From AI model and agent development to software, cloud, and security awareness — practical technology services for organisations and individuals worldwide.</p>
         <div className="services-grid">
+          <div className="service-card">
+            <div className="service-icon">🤖</div>
+            <div className="service-title">AI Models &amp; Agents</div>
+            <p className="service-desc">Training and deployment support for AI models and agents, helping turn AI capabilities into practical solutions.</p>
+            <span className="service-tag">MODELS · AGENTS · DEPLOYMENT</span>
+          </div>
+          <div className="service-card">
+            <div className="service-icon">🧪</div>
+            <div className="service-title">AI Evaluation &amp; Safety</div>
+            <p className="service-desc">Reinforcement Learning from Human Feedback (RLHF) output evaluation, AI safety testing, and model behaviour assessment.</p>
+            <span className="service-tag">RLHF · SAFETY · EVALUATION</span>
+          </div>
           <div className="service-card">
             <div className="service-icon">🛡️</div>
             <div className="service-title">IT Consultancy</div>
@@ -129,7 +143,7 @@ export default function MockupLanding() {
             </div>
             <div className="screen-body">
               <div style={{ fontFamily: "var(--font-mono)", fontSize: "0.7rem", color: "var(--cyan)", marginBottom: "16px" }}>
-                THREAT INTELLIGENCE FEED — LIVE
+                EXAMPLE THREAT INTELLIGENCE FEED — ILLUSTRATIVE DATA
               </div>
               <div className="screen-row"><span className="threat-label">Phishing Campaign Detected</span><span className="threat-badge high">HIGH</span></div>
               <div className="screen-row"><span className="threat-label">CVE-2025-4421 — Patch Available</span><span className="threat-badge med">MED</span></div>
@@ -143,7 +157,7 @@ export default function MockupLanding() {
                 </div>
                 <div style={{ textAlign: "right" }}>
                   <div style={{ fontSize: "0.75rem", color: "var(--gray)", fontFamily: "var(--font-mono)" }}>3 Alerts Active</div>
-                  <div style={{ fontSize: "0.7rem", color: "var(--gray)", marginTop: "4px" }}>Updated 2 min ago</div>
+                  <div style={{ fontSize: "0.7rem", color: "var(--gray)", marginTop: "4px" }}>Example data</div>
                 </div>
               </div>
             </div>

@@ -429,6 +429,9 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "cookiePolicy": "Cookie Policy",
-    "legal": "Legal"
+    "legal": "Legal",
+    "privacyDescription": "How we handle information you share with us and data generated when you visit this website.",
+    "termsDescription": "The terms for using this website.",
+    "cookiePolicyDescription": "Information about browser storage and analytics on this website."
   }
 }

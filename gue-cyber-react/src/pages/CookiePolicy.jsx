@@ -41,8 +41,8 @@ export default function CookiePolicy() {
               What this means
             </Typography>
             <Typography sx={{ color: "#3d3830", lineHeight: 1.75 }}>
-              We do not set cookies for behavioral analytics, remarketing, or ad personalization. We use only essential
-              browser storage to remember your privacy preference and to keep the consent banner from showing repeatedly.
+              We use browser storage to remember your privacy notice acknowledgement and language preference. This
+              website also uses Vercel Web Analytics to understand visits.
             </Typography>
           </Box>
         </Container>
@@ -51,16 +51,17 @@ export default function CookiePolicy() {
       <Box sx={{ py: { xs: 9, md: 13 }, background: "#ffffff" }}>
         <Container maxWidth="lg">
           <Box sx={{ p: { xs: 3, md: 5 }, border: "1px solid var(--border)", borderRadius: 4, boxShadow: "var(--shadow-sm)" }}>
-            <Typography variant="h5" sx={{ mb: 1.2 }}>Future changes</Typography>
+            <Typography variant="h5" sx={{ mb: 1.2 }}>Analytics</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              If cookie-based integrations are introduced in the future, such as support widgets or analytics tools, this
-              page will be updated with clear details and user control options.
+              Vercel Web Analytics collects website usage information. More information about its data handling is
+              available in Vercel&apos;s privacy documentation.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Consent controls</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              You can clear your browser storage at any time to remove the saved privacy notice acknowledgement. Doing so
-              will cause the notice to appear again on your next visit.
+              You can clear your browser storage to remove saved preferences. The privacy notice will appear again.
+              Earlier versions of the assessment form may also have stored submitted details in your browser; clearing
+              this site&apos;s storage removes those local copies.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Questions</Typography>

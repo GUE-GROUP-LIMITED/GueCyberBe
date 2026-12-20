@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { config } from "../lib/config";
 import { supabase } from "../lib/supabase";
+import { bookingConfirmation } from "../bookingResponse";
 import "./Assessment.css";
 
 function isWeekendDateTimeLocal(value) {
@@ -99,7 +100,7 @@ export default function Assessment() {
   const [email, setEmail] = useState("");
   const [preferredDateTime, setPreferredDateTime] = useState("");
   const [message, setMessage] = useState("");
-  const [submitted, setSubmitted] = useState(false);
+  const [confirmation, setConfirmation] = useState("");
   const [submitError, setSubmitError] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
@@ -120,11 +121,6 @@ export default function Assessment() {
     setSubmitting(true);
 
     try {
-      const key = "guecyber_leads";
-      const existing = JSON.parse(localStorage.getItem(key) || '[]');
-      existing.push({ fullName, email, preferredDateTime, message, createdAt: new Date().toISOString() });
-      localStorage.setItem(key, JSON.stringify(existing));
-
       if (!supabase) {
         throw new Error("Supabase is not configured.");
       }
@@ -141,24 +137,14 @@ export default function Assessment() {
         },
       });
 
-      if (error || data?.error) {
-        throw new Error(data?.error || error?.message || "Failed to submit booking request.");
-      }
-
-      setSubmitted(true);
+      setConfirmation(bookingConfirmation(data, error));
       setFullName("");
       setEmail("");
       setPreferredDateTime("");
       setMessage("");
     } catch (err) {
-      const messageText = err instanceof Error ? err.message : "Could not submit your booking. Please try again.";
-      if (messageText.includes("Failed to send a request to the Edge Function")) {
-        setSubmitError(
-          "Booking service is unreachable. Redeploy the create-booking-and-calendar Edge Function and verify its secrets/config for this environment.",
-        );
-      } else {
-        setSubmitError(messageText);
-      }
+      console.error("Booking submission failed", err);
+      setSubmitError("We could not confirm your request. Please contact info@guecyber.com instead; your request may already have been received.");
     } finally {
       setSubmitting(false);
     }
@@ -202,7 +188,7 @@ export default function Assessment() {
               <h2>Request your slot</h2>
               <p>Tell us when you would like to speak and include any context that will help us prepare.</p>
             </div>
-            {!submitted ? (
+            {!confirmation ? (
               <form onSubmit={handleSubmit} className="assessment-form">
                 <label htmlFor="assessment-name">Full Name</label>
                 <input
@@ -243,16 +229,16 @@ export default function Assessment() {
                   rows={4}
                 />
 
-                {submitError ? <p className="assessment-error">{submitError}</p> : null}
+                {submitError ? <p className="assessment-error" role="alert">{submitError}</p> : null}
 
                 <button type="submit" className="assessment-submit" disabled={submitting}>
                   {submitting ? "Submitting..." : "Request Assessment"}
                 </button>
               </form>
             ) : (
-              <div className="assessment-success">
-                <h2>Request Sent</h2>
-                <p>Thanks. Your request has been received. We will contact you shortly to confirm the session.</p>
+              <div className="assessment-success" role="status">
+                <h2>Request Received</h2>
+                <p>{confirmation}</p>
               </div>
             )}
           </div>

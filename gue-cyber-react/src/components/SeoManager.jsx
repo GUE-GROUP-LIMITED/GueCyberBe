@@ -2,31 +2,31 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const SITE_NAME = "Gue Cyber";
-const DEFAULT_TITLE = "Gue Cyber | IT Consultancy, Software Development, Security Awareness";
+const DEFAULT_TITLE = "Gue Cyber | AI Models, Agents & Technology Services";
 const DEFAULT_DESCRIPTION =
-  "Gue Cyber delivers IT consultancy, software development, QA support, cloud setup, and practical security awareness for organisations and individuals worldwide.";
+  "Gue Cyber provides AI model and agent training, deployment, RLHF output evaluation, AI safety testing, software development, and IT services worldwide.";
 const DEFAULT_IMAGE = "/img/gue (5).jpg";
 
 const routeMeta = {
   "/": {
-    title: "Gue Cyber | IT Consultancy, Software Development, Security Awareness",
+    title: "Gue Cyber | AI Models, Agents & Technology Services",
     description:
-      "Gue Cyber provides practical IT consultancy, software development, and security awareness services for organisations and individuals worldwide.",
+      "Gue Cyber provides AI model and agent training, deployment, RLHF output evaluation, AI safety testing, and technology services worldwide.",
   },
   "/about": {
     title: "About | Gue Cyber",
     description:
-      "Learn about Gue Cyber Limited and its practical approach to IT, software, and security work for clients worldwide.",
+      "Learn about Gue Cyber Limited and its approach to AI models and agents, software, IT, and security for clients worldwide.",
   },
   "/services": {
     title: "Services | Gue Cyber",
     description:
-      "Explore Gue Cyber services across IT consultancy, software development, QA, cloud support, and security awareness.",
+      "Explore AI model and agent training, deployment, RLHF output evaluation, AI safety testing, software development, and IT services.",
   },
   "/contact": {
     title: "Contact | Gue Cyber",
     description:
-      "Contact Gue Cyber to discuss IT support, software projects, cloud setup, or security assessment needs.",
+      "Contact Gue Cyber to discuss AI models, agents, safety testing, software projects, IT support, or security assessment needs.",
   },
   "/careers": {
     title: "Careers | Gue Cyber",

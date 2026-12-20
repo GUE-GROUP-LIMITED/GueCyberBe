@@ -57,8 +57,8 @@ export default function CookieConsentBanner() {
               Privacy notice
             </Typography>
             <Typography sx={{ color: "#475569", fontSize: "0.92rem", lineHeight: 1.6, maxWidth: 860 }}>
-              We do not use analytics or advertising cookies. We only use essential browser storage to remember this
-              notice and keep your privacy preference visible on future visits.
+              We use browser storage to remember this notice and your language preference. This website also uses
+              Vercel Web Analytics to understand visits. See our policies for details.
             </Typography>
           </Box>
 

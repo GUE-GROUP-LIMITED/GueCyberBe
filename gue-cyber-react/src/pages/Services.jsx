@@ -2,6 +2,20 @@ import "./mockupLanding.css";
 
 const services = [
   {
+    icon: "🤖",
+    title: "AI Models & Agents",
+    description:
+      "Training and deployment support for AI models and agents, helping turn AI capabilities into practical solutions.",
+    tag: "MODELS · AGENTS · DEPLOYMENT",
+  },
+  {
+    icon: "🧪",
+    title: "AI Evaluation & Safety",
+    description:
+      "Reinforcement Learning from Human Feedback (RLHF) output evaluation, AI safety testing, and model behaviour assessment.",
+    tag: "RLHF · SAFETY · EVALUATION",
+  },
+  {
     icon: "🛡️",
     title: "IT Consultancy",
     description:
@@ -75,9 +89,8 @@ export default function Services() {
             <div className="hero-badge">Services · Worldwide · Practical Technical Delivery</div>
             <h1>Services Built For Real-World Operations, Not Slide Decks</h1>
             <p>
-              Gue Cyber supports organisations and individuals worldwide with practical IT consultancy, software delivery, testing,
-              cloud setup, and security awareness. The focus is straightforward: make technology more usable, more
-              reliable, and easier to operate.
+              Gue Cyber supports organisations and individuals worldwide with AI model and agent training, deployment,
+              and evaluation, alongside IT consultancy, software delivery, cloud support, and security awareness.
             </p>
             <div className="hero-actions" style={{ marginTop: "32px" }}>
               <a href="/assessment" className="btn-primary">Book a Free Assessment</a>
@@ -103,10 +116,10 @@ export default function Services() {
 
       <section id="services" className="services-bg compact-section">
         <div className="section-label">// Service Areas</div>
-        <div className="section-title">Technical Support Across Delivery, Operations, and Security</div>
+        <div className="section-title">AI and Technical Support Across Delivery, Operations, and Security</div>
         <p className="section-sub">
-          The work spans immediate operational support and longer-term build projects, with the same design language and
-          practical delivery approach used across the site.
+          From AI model evaluation and agent deployment to software and IT support, we focus on practical delivery
+          tailored to each project.
         </p>
         <div className="services-grid">
           {services.map((service) => (
@@ -161,7 +174,7 @@ export default function Services() {
             </div>
             <div className="screen-body">
               <div style={{ fontFamily: "var(--font-mono)", fontSize: "0.7rem", color: "var(--cyan)", marginBottom: "16px" }}>
-                SIGNALS · STATUS · TIMELINE
+                EXAMPLE SIGNALS · STATUS · TIMELINE
               </div>
               <div className="screen-row"><span className="threat-label">Suspicious login activity</span><span className="threat-badge high">HIGH</span></div>
               <div className="screen-row"><span className="threat-label">Open-source dependency update</span><span className="threat-badge med">MED</span></div>
@@ -175,7 +188,7 @@ export default function Services() {
                 </div>
                 <div style={{ textAlign: "right" }}>
                   <div style={{ fontSize: "0.75rem", color: "var(--gray)", fontFamily: "var(--font-mono)" }}>3 active items</div>
-                  <div style={{ fontSize: "0.7rem", color: "var(--gray)", marginTop: "4px" }}>Updated 2 min ago</div>
+                  <div style={{ fontSize: "0.7rem", color: "var(--gray)", marginTop: "4px" }}>Illustrative data</div>
                 </div>
               </div>
             </div>

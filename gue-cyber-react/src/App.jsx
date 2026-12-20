@@ -86,11 +86,17 @@ const theme = createTheme({
 });
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
-  }, [pathname]);
+    const frame = window.requestAnimationFrame(() => {
+      const target = hash && document.getElementById(decodeURIComponent(hash.slice(1)));
+      const headerHeight = document.querySelector(".site-header nav")?.getBoundingClientRect().height || 0;
+      const top = target ? target.getBoundingClientRect().top + window.scrollY - headerHeight - 16 : 0;
+      window.scrollTo({ top: Math.max(0, top), left: 0, behavior: 'auto' });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [pathname, hash]);
 
   return null;
 }

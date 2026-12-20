@@ -315,6 +315,9 @@
     "privacy": "Confidentialité",
     "terms": "Conditions",
     "cookiePolicy": "Politique relative aux cookies",
-    "legal": "Légal"
+    "legal": "Légal",
+    "privacyDescription": "Comment nous traitons les informations que vous partagez et les données générées lors de votre visite.",
+    "termsDescription": "Les conditions d'utilisation de ce site.",
+    "cookiePolicyDescription": "Informations sur le stockage du navigateur et les statistiques de ce site."
   }
 }

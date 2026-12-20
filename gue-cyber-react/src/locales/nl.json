@@ -315,6 +315,9 @@
     "privacy": "Privacy",
     "terms": "Voorwaarden",
     "cookiePolicy": "Cookiebeleid",
-    "legal": "Juridisch"
+    "legal": "Juridisch",
+    "privacyDescription": "Hoe wij omgaan met informatie die u deelt en gegevens die ontstaan bij uw bezoek.",
+    "termsDescription": "De voorwaarden voor het gebruik van deze website.",
+    "cookiePolicyDescription": "Informatie over browseropslag en statistieken op deze website."
   }
 }

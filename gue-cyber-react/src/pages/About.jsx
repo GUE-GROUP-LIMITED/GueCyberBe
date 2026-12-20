@@ -2,6 +2,14 @@ import "./mockupLanding.css";
 
 const capabilities = [
   {
+    title: "AI models and agents",
+    text: "Training and deployment support for AI models and agents.",
+  },
+  {
+    title: "AI evaluation and safety",
+    text: "RLHF output evaluation, AI safety testing, and model behaviour assessment.",
+  },
+  {
     title: "IT consultancy",
     text: "Practical technology advice and support for individuals and organisations.",
   },
@@ -45,9 +53,8 @@ export default function About() {
             <div className="hero-badge">About Gue Cyber · Worldwide</div>
             <h1>Practical Technology, Built Around Your Needs</h1>
             <p>
-              Gue Cyber Limited is an Irish company providing practical IT consultancy, software development,
-              testing support, and security awareness for clients worldwide. We combine clear communication with
-              delivery anchored in real technical work.
+              Gue Cyber Limited is an Irish company providing AI model and agent training, deployment, and evaluation,
+              alongside software development, IT consultancy, and security awareness for clients worldwide.
             </p>
             <div className="hero-actions" style={{ marginTop: "32px" }}>
               <a href="/contact" className="btn-primary">Start a Conversation</a>
@@ -60,7 +67,7 @@ export default function About() {
             <h2>Gue Cyber today</h2>
             <ul className="page-list">
               <li><strong>Worldwide focus</strong>Practical technology services for organisations and individuals around the world.</li>
-              <li><strong>Cross-functional work</strong>IT support, software delivery, QA, cloud setup, and security guidance.</li>
+              <li><strong>Cross-functional work</strong>AI models and agents, evaluation, software delivery, IT support, and security guidance.</li>
               <li><strong>Built around clarity</strong>Small teams benefit most from fewer layers and faster communication.</li>
             </ul>
           </aside>

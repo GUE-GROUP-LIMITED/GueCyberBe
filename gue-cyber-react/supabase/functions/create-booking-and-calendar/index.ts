@@ -221,13 +221,6 @@ Deno.serve(async (req: Request) => {
     const smtpPass = Deno.env.get("SMTP_PASS") || "";
     const toEmail = Deno.env.get("BOOKING_TO_EMAIL") || "gabriel.aloho@guecyber.com";
 
-    if (enableBookingSmtp && (!smtpUser || !smtpPass)) {
-      return new Response(
-        JSON.stringify({ error: "SMTP credentials (SMTP_USER, SMTP_PASS) are not set in Supabase function secrets." }),
-        { status: 500, headers: { ...corsHeaders, "Content-Type": "application/json" } },
-      );
-    }
-
     // --- Build .ics invite ---
     const uid = `booking-${crypto.randomUUID()}@guecyber.com`;
     const endDateTime = addMinutes(preferredDateTime, 60);
@@ -270,9 +263,8 @@ Deno.serve(async (req: Request) => {
 
     // --- Send via cPanel SMTP (optional) ---
     let mailSent = false;
-    let mailWarning = "Email delivery is currently disabled for this environment.";
 
-    if (enableBookingSmtp) {
+    if (enableBookingSmtp && smtpUser && smtpPass) {
       const smtpTls = normalizeSmtpTlsMode(smtpTlsModeRaw, smtpPort);
       const primaryTransport = { port: smtpPort, tls: smtpTls };
       const fallbackTransport = smtpTls ? { port: 587, tls: false } : { port: 465, tls: true };
@@ -291,9 +283,8 @@ Deno.serve(async (req: Request) => {
         ],
       };
 
-      const { SMTPClient } = await import("https://deno.land/x/denomailer@1.6.0/mod.ts");
-
       const sendWithTransport = async (transport: { port: number; tls: boolean }) => {
+        const { SMTPClient } = await import("https://deno.land/x/denomailer@1.6.0/mod.ts");
         const client = new SMTPClient({
           connection: {
             hostname: smtpHost,
@@ -321,7 +312,6 @@ Deno.serve(async (req: Request) => {
         try {
           await sendWithTransport(primaryTransport);
           mailSent = true;
-          mailWarning = "";
         } catch (firstError) {
           const firstMessage = firstError instanceof Error ? firstError.message : String(firstError);
           const protocolError = /invalid cmd|starttls|tls|ssl/i.test(firstMessage);
@@ -333,40 +323,53 @@ Deno.serve(async (req: Request) => {
 
           await sendWithTransport(fallbackTransport);
           mailSent = true;
-          mailWarning = "";
         }
       } catch (mailError) {
         const msg = mailError instanceof Error ? mailError.message : String(mailError);
-        mailWarning = `Booking saved, but email delivery failed: ${msg}`;
         console.error("SMTP send failed", msg);
       }
+    } else {
+      console.error("Booking email is disabled or SMTP credentials are missing");
     }
 
-    // --- Optionally save to Supabase ---
+    // --- Save to Supabase when configured ---
+    let persisted = false;
     const supabaseUrl = Deno.env.get("SUPABASE_URL");
     const serviceRoleKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
     if (supabaseUrl && serviceRoleKey) {
-      const db = createClient(supabaseUrl, serviceRoleKey, {
-        auth: { persistSession: false, autoRefreshToken: false },
-      });
-      await db.from("booking_requests").insert([{
-        full_name: fullName,
-        email: clientEmail,
-        company,
-        service,
-        message,
-        preferred_datetime_local: preferredDateTime,
-        timezone,
-      }]);
+      try {
+        const db = createClient(supabaseUrl, serviceRoleKey, {
+          auth: { persistSession: false, autoRefreshToken: false },
+        });
+        const { error } = await db.from("booking_requests").insert([{
+          full_name: fullName,
+          email: clientEmail,
+          company,
+          service,
+          message,
+          preferred_datetime_local: preferredDateTime,
+          timezone,
+        }]);
+        if (error) {
+          console.error("Booking persistence failed", error.message);
+        } else {
+          persisted = true;
+        }
+      } catch (error) {
+        console.error("Booking persistence failed", error);
+      }
+    } else {
+      console.error("Booking database is not configured");
     }
 
-    return new Response(JSON.stringify({ ok: true, mailSent, warning: mailWarning || undefined }), {
-      status: 200,
+    const ok = mailSent || persisted;
+    return new Response(JSON.stringify({ ok, mailSent, persisted }), {
+      status: ok ? 200 : 503,
       headers: { ...corsHeaders, "Content-Type": "application/json" },
     });
   } catch (error) {
-    const msg = error instanceof Error ? error.message : "Unknown error";
-    return new Response(JSON.stringify({ error: msg }), {
+    console.error("Booking request failed", error);
+    return new Response(JSON.stringify({ error: "Could not process booking request." }), {
       status: 500,
       headers: { ...corsHeaders, "Content-Type": "application/json" },
     });

@@ -39,8 +39,8 @@ export default function Privacy() {
           <Box sx={{ bgcolor: "#fff4ee", borderRadius: { xs: 4, md: 5 }, px: { xs: 2.5, md: 6 }, py: { xs: 4, md: 5 } }}>
             <Typography sx={{ fontWeight: 800, color: "#1a1a1a", mb: 1 }}>At a glance</Typography>
             <Box component="ul" sx={{ m: 0, pl: 2.5, color: "#3d3830", lineHeight: 1.8 }}>
-              <Typography component="li">We do not use analytics cookies or advertising trackers.</Typography>
-              <Typography component="li">We use essential browser storage only to remember your privacy preference.</Typography>
+              <Typography component="li">We use Vercel Web Analytics to understand website visits.</Typography>
+              <Typography component="li">Browser storage remembers your privacy notice acknowledgement and language preference.</Typography>
               <Typography component="li">We collect data you submit through forms or direct contact.</Typography>
               <Typography component="li">Requests can be sent to info@guecyber.com.</Typography>
             </Box>
@@ -54,38 +54,37 @@ export default function Privacy() {
             <Typography variant="h4" sx={{ mb: 2 }}>Information we collect</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
               We collect personal information you choose to provide, including name, email address, organization details,
-              service preferences, and message content submitted through our contact and newsletter forms.
+              service preferences, and message content submitted through our contact, assessment, or application forms.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>How we use your data</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              We use this information to respond to enquiries, manage newsletter subscriptions, provide requested services,
-              and support legitimate business operations. We do not sell or rent personal data.
+              We use this information to respond to enquiries and applications, provide requested services,
+              and support business operations.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Sharing and processors</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              We may share data only with essential service providers such as email and hosting infrastructure providers,
-              and only where appropriate protections are in place. We do not use advertising or behavioral analytics vendors.
+              We use service providers including hosting, database, email, and analytics providers to operate the site
+              and handle submissions.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Retention and rights</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              Contact enquiries are kept for up to 24 months after last interaction unless longer retention is required for
-              legal or contractual reasons. Newsletter records are kept until you unsubscribe. You may request access,
-              correction, deletion, restriction, or objection by emailing info@guecyber.com.
+              Retention depends on the purpose of the information and applicable obligations. You may contact us at
+              info@guecyber.com about access, correction, deletion, restriction, or objection.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Lawful basis</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              We process enquiry data under legitimate interests and contract-related steps when you ask us to provide a
-              service. Newsletter communication is sent only where you have given consent.
+              Depending on the context, processing may be based on legitimate interests, steps taken at your request
+              before entering a contract, consent, or legal obligations.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>International operations</Typography>
             <Typography sx={{ color: "var(--text-muted)" }}>
-              We serve clients across multiple jurisdictions. Where cross-border data processing applies, lawful safeguards
-              and appropriate data protection mechanisms are used to ensure compliance with all applicable regulations.
+              Our service providers may process information in different jurisdictions. Contact us for information
+              about international processing and applicable safeguards.
             </Typography>
           </Box>
         </Container>

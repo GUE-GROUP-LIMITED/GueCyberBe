@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { config } from "../lib/config";
 import { supabase } from "../lib/supabase";
+import { bookingConfirmation } from "../bookingResponse";
 import "./Contact.css";
 
 function isWeekendDateTimeLocal(value) {
@@ -107,6 +108,8 @@ export default function Contact() {
   });
   const [errors, setErrors] = useState({});
   const [submitMessage, setSubmitMessage] = useState("");
+  const [submitFailed, setSubmitFailed] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
 
   const handleChange = (field) => (event) => {
     const value = event.target.value;
@@ -144,6 +147,8 @@ export default function Contact() {
       return;
     }
 
+    setSubmitting(true);
+    setSubmitMessage("");
     try {
       if (!supabase) {
         throw new Error("Supabase is not configured.");
@@ -161,11 +166,9 @@ export default function Contact() {
         },
       });
 
-      if (error || data?.error) {
-        throw new Error(data?.error || error?.message || "Could not submit booking request.");
-      }
-
-      setSubmitMessage("Thanks. Your request has been received. We will contact you shortly.");
+      const confirmation = bookingConfirmation(data, error);
+      setSubmitFailed(false);
+      setSubmitMessage(confirmation);
       setFormData({
         fullName: "",
         email: "",
@@ -176,8 +179,12 @@ export default function Contact() {
         consent: false,
       });
     } catch (err) {
-      const msg = err instanceof Error ? err.message : "Could not submit booking request.";
+      console.error("Booking submission failed", err);
+      const msg = "We could not confirm your request. Please contact info@guecyber.com instead; your request may already have been received.";
+      setSubmitFailed(true);
       setSubmitMessage(msg);
+    } finally {
+      setSubmitting(false);
     }
   };
 
@@ -191,8 +198,8 @@ export default function Contact() {
             <p className="contact-label-kicker">// Contact Gue Cyber</p>
             <h1>Tell Us What You Need Help With</h1>
             <p>
-              Use this form if you want to discuss IT support, software development, testing, cloud setup, or a basic
-              security review. If the fastest next step is an assessment, you can also book that directly.
+              Use this form to discuss AI model or agent training, deployment and evaluation, IT support, software
+              development, testing, cloud setup, or a basic security review.
             </p>
             <div className="contact-points">
               <div className="contact-point">
@@ -274,6 +281,8 @@ export default function Contact() {
                     onChange={handleChange("service")}
                   >
                     <option value="">Select a service</option>
+                    <option value="AI Models and Agents">AI Models and Agents</option>
+                    <option value="AI Evaluation and Safety">AI Evaluation and Safety</option>
                     <option value="assessment">Security Assessment</option>
                     <option value="consulting">IT Consultancy</option>
                     <option value="itSupport">Software Development</option>
@@ -338,10 +347,10 @@ export default function Contact() {
                   {errors.consent ? <p className="contact-error">{errors.consent}</p> : null}
                 </div>
 
-                {submitMessage ? <div className="contact-success">{submitMessage}</div> : null}
+                {submitMessage ? <div className={submitFailed ? "contact-error" : "contact-success"} role={submitFailed ? "alert" : "status"}>{submitMessage}</div> : null}
 
-                <button type="submit" className="contact-submit">
-                  <span>Submit Request</span>
+                <button type="submit" className="contact-submit" disabled={submitting}>
+                  <span>{submitting ? "Submitting..." : "Submit Request"}</span>
                   <span aria-hidden="true">&rarr;</span>
                 </button>
               </form>
