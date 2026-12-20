@@ -6,7 +6,7 @@ const services = [
     title: "IT Consultancy",
     description:
       "Practical support for device setup, troubleshooting, software rollouts, and technology decisions for individuals and small teams.",
-    tag: "ZELFSTANDIGE · ON-DEMAND",
+    tag: "CONSULTANCY · ON-DEMAND",
   },
   {
     icon: "📋",
@@ -72,10 +72,10 @@ export default function Services() {
         <div className="page-glow"></div>
         <div className="page-wrap">
           <div className="page-copy">
-            <div className="hero-badge">🇧🇪 Services · Belgium · Direct Technical Delivery</div>
+            <div className="hero-badge">Services · Worldwide · Practical Technical Delivery</div>
             <h1>Services Built For Real-World Operations, Not Slide Decks</h1>
             <p>
-              Gue Cyber supports Belgian SMEs and individuals with practical IT consultancy, software delivery, testing,
+              Gue Cyber supports organisations and individuals worldwide with practical IT consultancy, software delivery, testing,
               cloud setup, and security awareness. The focus is straightforward: make technology more usable, more
               reliable, and easier to operate.
             </p>

@@ -29,7 +29,7 @@ export default function Footer() {
     ];
 
     const socialLinks = [
-        { label: "LinkedIn", href: "https://www.linkedin.com", icon: <LinkedInIcon /> },
+        { label: "LinkedIn", href: "https://www.linkedin.com/company/gue-cyber/home/?viewAsMember=true", icon: <LinkedInIcon /> },
         { label: "Website", href: "/", icon: <PublicIcon /> },
         { label: "Email", href: "mailto:info@guecyber.com", icon: <EmailOutlinedIcon /> },
     ];

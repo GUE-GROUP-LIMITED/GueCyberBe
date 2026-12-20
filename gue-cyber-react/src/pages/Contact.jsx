@@ -196,8 +196,12 @@ export default function Contact() {
             </p>
             <div className="contact-points">
               <div className="contact-point">
-                <strong>Based in Avelgem, West Flanders</strong>
-                <span>Working with individuals, SMEs, and teams that need direct technical input in Belgium.</span>
+                <strong>Worldwide enquiries</strong>
+                <span>Supporting individuals, SMEs, and teams around the world.</span>
+              </div>
+              <div className="contact-point">
+                <strong>Company address</strong>
+                <span>1 McElwain Terrace, Newbridge, Co. Kildare, W12 C434, Ireland</span>
               </div>
               <div className="contact-point">
                 <strong>Use the form for scoped requests</strong>

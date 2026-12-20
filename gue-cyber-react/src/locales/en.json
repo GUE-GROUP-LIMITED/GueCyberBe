@@ -97,7 +97,7 @@
       "button2": "Contact Us"
     },
     "tiles": {
-      "tile1": { "title": "Belgium-based", "text": "Local support and compliance knowledge for Belgian organisations." },
+      "tile1": { "title": "Worldwide focus", "text": "Practical technology support for organisations around the world." },
       "tile2": { "title": "Free basic security assessment", "text": "Request a concise review to uncover obvious gaps and next steps." },
       "tile3": { "title": "Small-business specialist", "text": "Practical, low-friction security and IT services for small teams." },
       "tile4": { "title": "Transparent deliverables", "text": "Clear reports, timelines, and realistic recommendations — no surprises." }
@@ -109,7 +109,7 @@
     },
     "description": "GUE CYBER was founded to deliver AI automation, software development, and cybersecurity services to businesses that want practical support.",
     "aboutTitle": "About Us",
-    "aboutText": "We are a Belgian technology business focused on AI automation, software development, and cybersecurity services.",
+    "aboutText": "We are an Irish technology company focused on AI automation, software development, and cybersecurity services for clients worldwide.",
     "mission": "Our Mission",
     "missionText": "To help organizations scale efficiently through practical AI automation, software engineering, and cybersecurity delivered clearly and professionally.",
     "values": "Our Values",
@@ -245,11 +245,11 @@
     "seoTitle": "SEO Content Strategy",
     "seoPagesTitle": "Recommended SEO Pages",
     "seoPages": [
-      "Cybersecurity Services Belgium",
-      "Managed IT Services Belgium",
+      "Cybersecurity Services",
+      "Managed IT Services",
       "Small Business Cybersecurity",
       "Vulnerability Assessment Services",
-      "IT Support Avelgem",
+      "Business IT Support",
       "Cloud Security Solutions"
     ],
     "blogTitle": "Blog Content Ideas",
@@ -266,13 +266,13 @@
     ],
     "keywordsTitle": "Best SEO Keywords",
     "keywords": [
-      "cybersecurity Belgium",
-      "IT consulting Belgium",
-      "cybersecurity services Belgium",
+      "cybersecurity services",
+      "IT consulting",
+      "cybersecurity support",
       "small business cybersecurity",
-      "managed IT services Belgium",
+      "managed IT services",
       "cybersecurity for schools",
-      "business IT support Belgium"
+      "business IT support"
     ],
     "designTitle": "Complete Modern Design Direction",
     "styleTitle": "Style",
@@ -386,7 +386,7 @@
     "platform": "Platform",
     "resources": "Resources",
     "company": "Company",
-    "description": "Cybersecurity & IT solutions for small businesses, schools, organizations, and growing companies in Belgium and internationally. Cybersecurity audits, incident response, and managed IT security — practical services for business continuity.",
+    "description": "Cybersecurity & IT solutions for small businesses, schools, organizations, and growing companies worldwide. Cybersecurity audits, incident response, and managed IT security — practical services for business continuity.",
     "newsletter": "Your source for cyber business updates",
     "newsletterDesc": "Join our monthly brief with concise insights on cybersecurity, IT support, business continuity, and digital transformation.",
     "email": "you@company.com",

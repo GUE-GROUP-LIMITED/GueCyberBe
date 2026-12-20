@@ -97,7 +97,7 @@
       "button2": "Contact opnemen"
     },
     "tiles": {
-      "tile1": { "title": "Belgisch gevestigd", "text": "Lokale ondersteuning en kennis van regelgeving voor Belgische organisaties." },
+      "tile1": { "title": "Wereldwijde focus", "text": "Praktische technologische ondersteuning voor organisaties wereldwijd." },
       "tile2": { "title": "Gratis basisbeoordeling", "text": "Vraag een beknopte beoordeling aan om duidelijke lacunes en vervolgstappen te ontdekken." },
       "tile3": { "title": "Specialist voor kleine bedrijven", "text": "Praktische, laagdrempelige AI-automatisering, softwareontwikkeling en cybersecurity voor kleine teams." },
       "tile4": { "title": "Transparante leveringen", "text": "Duidelijke rapporten, tijdlijnen en realistische aanbevelingen — zonder verrassingen." }
@@ -109,7 +109,7 @@
     },
     "description": "GUE CYBER is opgericht om praktische AI-automatisering, softwareontwikkeling en cybersecuritydiensten te leveren.",
     "aboutTitle": "Over ons",
-    "aboutText": "We zijn een Belgisch technologiebedrijf gespecialiseerd in AI-automatisering, softwareontwikkeling en cybersecuritydiensten.",
+    "aboutText": "We zijn een Iers technologiebedrijf gespecialiseerd in AI-automatisering, softwareontwikkeling en cybersecuritydiensten voor klanten wereldwijd.",
     "stat1": "Professioneel",
     "stat1Label": "Duidelijke levering",
     "stat2": "Betrouwbaar",
@@ -288,7 +288,7 @@
     "platform": "Platform",
     "resources": "Resources",
     "company": "Bedrijf",
-    "description": "AI-automatisering, softwareontwikkeling en cybersecuritydiensten voor kleine bedrijven, scholen, organisaties en groeiende bedrijven in België en internationaal. Praktische oplossingen voor bedrijfscontinuïteit en operationele prestaties.",
+    "description": "AI-automatisering, softwareontwikkeling en cybersecuritydiensten voor kleine bedrijven, scholen, organisaties en groeiende bedrijven wereldwijd. Praktische oplossingen voor bedrijfscontinuïteit en operationele prestaties.",
     "newsletter": "Uw bron voor cyber business updates",
     "newsletterDesc": "Meld je aan voor onze maandelijkse samenvatting met inzichten in cyberbeveiliging, cloud, softwareleverantie en operationele weerstandskracht.",
     "email": "u@bedrijf.nl",

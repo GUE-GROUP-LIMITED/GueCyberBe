@@ -97,7 +97,7 @@
       "button2": "Nous contacter"
     },
     "tiles": {
-      "tile1": { "title": "Basé en Belgique", "text": "Support local et connaissance de la conformité pour les organisations belges." },
+      "tile1": { "title": "Une portée mondiale", "text": "Un soutien technologique pratique pour les organisations du monde entier." },
       "tile2": { "title": "Évaluation de sécurité gratuite", "text": "Demandez un examen concis pour identifier les lacunes évidentes et les étapes suivantes." },
       "tile3": { "title": "Spécialiste PME", "text": "Automatisation IA, développement logiciel et cybersécurité pratiques et légers pour les petites équipes." },
       "tile4": { "title": "Livrables transparents", "text": "Rapports clairs, calendriers et recommandations réalistes — sans surprise." }
@@ -109,7 +109,7 @@
     },
     "description": "GUE CYBER a été créée pour fournir des services pratiques d'automatisation IA, de développement logiciel et de cybersécurité.",
     "aboutTitle": "À propos de nous",
-    "aboutText": "Nous sommes une entreprise technologique belge spécialisée en automatisation IA, développement logiciel et cybersécurité.",
+    "aboutText": "Nous sommes une entreprise technologique irlandaise spécialisée en automatisation IA, développement logiciel et cybersécurité pour des clients du monde entier.",
     "stat1": "Mondial",
     "stat1Label": "Livraison claire",
     "stat2": "Fiable",
@@ -288,7 +288,7 @@
     "platform": "Plateforme",
     "resources": "Ressources",
     "company": "Entreprise",
-    "description": "Services d'automatisation IA, de développement logiciel et de cybersécurité pour les PME, écoles, organisations et entreprises en croissance en Belgique et à l'international. Des solutions pratiques pour la continuité métier et la performance opérationnelle.",
+    "description": "Services d'automatisation IA, de développement logiciel et de cybersécurité pour les PME, écoles, organisations et entreprises en croissance dans le monde entier. Des solutions pratiques pour la continuité métier et la performance opérationnelle.",
     "newsletter": "Votre source pour les mises à jour cyber business",
     "newsletterDesc": "Rejoignez notre bulletin mensuel avec des perspectives sur la cybersécurité, le cloud, la livraison logicielle et la résilience opérationnelle.",
     "email": "vous@entreprise.fr",

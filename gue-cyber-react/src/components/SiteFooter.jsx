@@ -12,8 +12,9 @@ export default function SiteFooter() {
             </span>
             <span className="brand-name">Gue<span>Cyber</span></span>
           </a>
-          <p>IT consultancy and technology services for individuals and SMEs in Belgium. Software development, IT support, security awareness, and the GueInsight platform.</p>
-          <p style={{fontSize:'0.78rem', opacity:0.65, marginTop:'8px'}}>Doorniksesteenweg 3 bus B101 · 8580 Avelgem · BE · info@guecyber.com</p>
+          <p>IT consultancy and technology services for individuals and organisations worldwide. Software development, IT support, security awareness, and the GueInsight platform.</p>
+          <p style={{fontSize:'0.78rem', opacity:0.65, marginTop:'8px'}}>Company address: 1 McElwain Terrace · Newbridge · Co. Kildare · W12 C434 · Ireland</p>
+          <p style={{fontSize:'0.78rem', opacity:0.65, marginTop:'8px'}}>Belgian contact: Doorniksesteenweg 3 bus B101 · 8580 Avelgem · BE · info@guecyber.com</p>
         </div>
 
         <div className="footer-links">
@@ -39,8 +40,7 @@ export default function SiteFooter() {
           <h4>COMPANY</h4>
           <ul>
             <li><a href="/about">About</a></li>
-            <li><a href="https://www.gabrielaloho.com" target="_blank" rel="noreferrer">Gabriel Aloho</a></li>
-            <li><a href="https://www.linkedin.com/in/gabriel-aloho/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.linkedin.com/company/gue-cyber/home/?viewAsMember=true" target="_blank" rel="noreferrer">LinkedIn</a></li>
             <li><a href="/privacy">Privacy Policy</a></li>
             <li><a href="/terms">Terms of Service</a></li>
           </ul>
@@ -48,7 +48,7 @@ export default function SiteFooter() {
       </div>
 
       <div className="footer-bottom">
-        <span>© 2026 Gue Cyber · Zelfstandige (Eenmanszaak) · Ondernemingsnummer 1037.163.392 · Avelgem, West Flanders, Belgium</span>
+        <span>© 2026 GUE CYBER LIMITED · Registered in Ireland · Company No. IE829375</span>
         <span><a href="https://www.guecyber.com" target="_blank" rel="noreferrer">guecyber.com</a></span>
       </div>
     </footer>

@@ -4,19 +4,19 @@ import { useLocation } from "react-router-dom";
 const SITE_NAME = "Gue Cyber";
 const DEFAULT_TITLE = "Gue Cyber | IT Consultancy, Software Development, Security Awareness";
 const DEFAULT_DESCRIPTION =
-  "Gue Cyber delivers IT consultancy, software development, QA support, cloud setup, and practical security awareness for Belgian organisations and individuals.";
+  "Gue Cyber delivers IT consultancy, software development, QA support, cloud setup, and practical security awareness for organisations and individuals worldwide.";
 const DEFAULT_IMAGE = "/img/gue (5).jpg";
 
 const routeMeta = {
   "/": {
     title: "Gue Cyber | IT Consultancy, Software Development, Security Awareness",
     description:
-      "Gue Cyber provides practical IT consultancy, software development, and security awareness services for Belgian SMEs and individuals.",
+      "Gue Cyber provides practical IT consultancy, software development, and security awareness services for organisations and individuals worldwide.",
   },
   "/about": {
     title: "About | Gue Cyber",
     description:
-      "Learn about Gue Cyber, the founder-led service model, and the practical approach behind our IT, software, and security work.",
+      "Learn about Gue Cyber Limited and its practical approach to IT, software, and security work for clients worldwide.",
   },
   "/services": {
     title: "Services | Gue Cyber",
