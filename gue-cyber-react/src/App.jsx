@@ -23,28 +23,29 @@ const Careers = lazy(() => import('./pages/Careers'));
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import CookiePolicy from "./pages/CookiePolicy";
+import "./theme.css";
 
 // Create a theme instance
 const theme = createTheme({
   palette: {
     mode: 'light',
     primary: {
-      main: '#0f2747',
+      main: '#1a1a1a',
     },
     secondary: {
-      main: '#22d3ee',
+      main: '#bd3500',
     },
     background: {
-      default: '#f8fafc',
+      default: '#f5f2ee',
       paper: '#ffffff',
     },
     text: {
-      primary: '#0b1220',
-      secondary: '#646a69',
+      primary: '#1a1a1a',
+      secondary: '#6b6560',
     },
   },
   typography: {
-    fontFamily: '"Figtree", "Inter", "Segoe UI", sans-serif',
+    fontFamily: '"DM Sans", "Segoe UI", sans-serif',
     h1: { fontWeight: 800, letterSpacing: '-0.03em' },
     h2: { fontWeight: 800, letterSpacing: '-0.02em' },
     h3: { fontWeight: 750, letterSpacing: '-0.01em' },
@@ -77,7 +78,7 @@ const theme = createTheme({
     MuiCssBaseline: {
       styleOverrides: {
         body: {
-          background: 'radial-gradient(900px 420px at 0% -5%, rgba(34,211,238,0.08), transparent 52%), radial-gradient(900px 380px at 100% 0%, rgba(15,39,71,0.06), transparent 60%), #f8fafc',
+          background: '#f5f2ee',
         },
       },
     },

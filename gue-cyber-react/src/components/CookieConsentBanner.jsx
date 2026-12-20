@@ -53,7 +53,7 @@ export default function CookieConsentBanner() {
           }}
         >
           <Box>
-            <Typography sx={{ fontWeight: 800, color: "#022c22", mb: 0.4 }}>
+            <Typography sx={{ fontWeight: 800, color: "#1a1a1a", mb: 0.4 }}>
               Privacy notice
             </Typography>
             <Typography sx={{ color: "#475569", fontSize: "0.92rem", lineHeight: 1.6, maxWidth: 860 }}>
@@ -68,10 +68,10 @@ export default function CookieConsentBanner() {
               to="/cookie-policy"
               variant="outlined"
               sx={{
-                borderColor: "rgba(2,44,34,0.2)",
-                color: "#022c22",
+                borderColor: "#e8e4df",
+                color: "#1a1a1a",
                 whiteSpace: "nowrap",
-                "&:hover": { borderColor: "#022c22" },
+                "&:hover": { borderColor: "#1a1a1a" },
               }}
             >
               Cookie Policy
@@ -80,11 +80,11 @@ export default function CookieConsentBanner() {
               onClick={acknowledge}
               variant="contained"
               sx={{
-                bgcolor: "#a3e635",
-                color: "#052e2b",
+                bgcolor: "#bd3500",
+                color: "#fff",
                 whiteSpace: "nowrap",
                 fontWeight: 800,
-                "&:hover": { bgcolor: "#bef264" },
+                "&:hover": { bgcolor: "#9d2c00" },
               }}
             >
               Got it

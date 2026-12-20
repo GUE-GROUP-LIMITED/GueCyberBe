@@ -36,11 +36,11 @@ export default function CookiePolicy() {
 
       <Box sx={{ px: { xs: 2, md: 3 }, py: { xs: 3, md: 5 }, background: "#ffffff" }}>
         <Container maxWidth="lg">
-          <Box sx={{ bgcolor: "#a3e635", borderRadius: { xs: 4, md: 5 }, px: { xs: 2.5, md: 6 }, py: { xs: 4, md: 5 } }}>
-            <Typography variant="h4" sx={{ color: "#052e2b", mb: 1.2 }}>
+          <Box sx={{ bgcolor: "#fff4ee", borderRadius: { xs: 4, md: 5 }, px: { xs: 2.5, md: 6 }, py: { xs: 4, md: 5 } }}>
+            <Typography variant="h4" sx={{ color: "#1a1a1a", mb: 1.2 }}>
               What this means
             </Typography>
-            <Typography sx={{ color: "#10403d", lineHeight: 1.75 }}>
+            <Typography sx={{ color: "#3d3830", lineHeight: 1.75 }}>
               We do not set cookies for behavioral analytics, remarketing, or ad personalization. We use only essential
               browser storage to remember your privacy preference and to keep the consent banner from showing repeatedly.
             </Typography>
@@ -80,7 +80,7 @@ export default function CookiePolicy() {
               maxWidth: { xs: "100%", lg: 1200 },
               mx: "auto",
               borderRadius: { xs: 4, md: 5 },
-              bgcolor: "#022c22",
+              bgcolor: "#1a1a1a",
               px: { xs: 3, md: 10 },
               py: { xs: 5.5, md: 8.5 },
             }}
@@ -97,14 +97,14 @@ export default function CookiePolicy() {
               variant="contained"
               endIcon={<ArrowForwardIcon />}
               sx={{
-                bgcolor: "#a3e635",
-                color: "#052e2b",
+                bgcolor: "#bd3500",
+                color: "#fff",
                 borderRadius: 999,
                 px: 3.8,
                 py: 1.2,
                 fontWeight: 800,
                 textTransform: "none",
-                "&:hover": { bgcolor: "#bef264" },
+                "&:hover": { bgcolor: "#9d2c00" },
               }}
             >
               Contact us

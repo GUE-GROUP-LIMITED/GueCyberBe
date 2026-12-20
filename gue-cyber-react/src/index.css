@@ -1,17 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap');
 
 :root {
-  --primary: #022c22;
-  --accent: #a3e635;
-  --accent-soft: rgba(163, 230, 53, 0.2);
-  --bg-body: #f8fafc;
+  --primary: #1a1a1a;
+  --accent: #bd3500;
+  --accent-soft: rgba(232, 73, 10, 0.1);
+  --bg-body: #f5f2ee;
   --bg-card: #ffffff;
-  --text-main: #0b1220;
-  --text-muted: #646a69;
-  --border: rgba(100, 106, 105, 0.22);
+  --text-main: #1a1a1a;
+  --text-muted: #6b6560;
+  --border: #e8e4df;
 
-  --font-main: 'Figtree', sans-serif;
-  --font-display: 'Figtree', sans-serif;
+  --font-main: 'DM Sans', sans-serif;
+  --font-display: 'DM Sans', sans-serif;
 
   --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
   --shadow-md: 0 10px 24px rgba(15, 23, 42, 0.07);
@@ -63,7 +63,7 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid rgba(14, 165, 164, 0.7);
+  outline: 3px solid #bd3500;
   outline-offset: 2px;
   border-radius: 8px;
 }

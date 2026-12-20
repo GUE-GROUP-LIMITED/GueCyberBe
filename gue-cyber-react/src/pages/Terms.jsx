@@ -67,11 +67,11 @@ export default function Terms() {
 
       <Box sx={{ px: { xs: 2, md: 3 }, py: { xs: 3, md: 5 }, background: "#ffffff" }}>
         <Container maxWidth="lg">
-          <Box sx={{ bgcolor: "#a3e635", borderRadius: { xs: 4, md: 5 }, px: { xs: 2.5, md: 6 }, pt: { xs: 4.5, md: 6.5 }, pb: { xs: 5, md: 7 } }}>
-            <Typography variant="h4" sx={{ color: "#052e2b", mb: 1.2 }}>
+          <Box sx={{ bgcolor: "#fff4ee", borderRadius: { xs: 4, md: 5 }, px: { xs: 2.5, md: 6 }, pt: { xs: 4.5, md: 6.5 }, pb: { xs: 5, md: 7 } }}>
+            <Typography variant="h4" sx={{ color: "#1a1a1a", mb: 1.2 }}>
               Key points
             </Typography>
-            <Typography sx={{ color: "#10403d", maxWidth: 900 }}>
+            <Typography sx={{ color: "#3d3830", maxWidth: 900 }}>
               Use of this website means acceptance of these terms, lawful usage obligations, and acknowledgement of our
               intellectual property and liability clauses.
             </Typography>
@@ -103,7 +103,7 @@ export default function Terms() {
               maxWidth: { xs: "100%", lg: 1200 },
               mx: "auto",
               borderRadius: { xs: 4, md: 5 },
-              bgcolor: "#022c22",
+              bgcolor: "#1a1a1a",
               px: { xs: 3, md: 10 },
               py: { xs: 5.5, md: 8.5 },
             }}
@@ -120,14 +120,14 @@ export default function Terms() {
               variant="contained"
               endIcon={<ArrowForwardIcon />}
               sx={{
-                bgcolor: "#a3e635",
-                color: "#052e2b",
+                bgcolor: "#bd3500",
+                color: "#fff",
                 borderRadius: 999,
                 px: 3.8,
                 py: 1.2,
                 fontWeight: 800,
                 textTransform: "none",
-                "&:hover": { bgcolor: "#bef264" },
+                "&:hover": { bgcolor: "#9d2c00" },
               }}
             >
               Contact us
