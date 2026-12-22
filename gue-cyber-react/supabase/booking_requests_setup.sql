@@ -14,10 +14,7 @@ create table if not exists public.booking_requests (
 
 alter table public.booking_requests enable row level security;
 
-create policy if not exists "Allow public inserts for booking requests"
-on public.booking_requests
-for insert
-to anon
-with check (true);
+revoke all on public.booking_requests from public, anon, authenticated;
+grant insert on public.booking_requests to service_role;
 
 create index if not exists booking_requests_created_at_idx on public.booking_requests(created_at desc);

@@ -10,8 +10,11 @@ does not deploy the function. Deploy it separately to the intended Supabase proj
 
 The function reports success only if SMTP accepts the notification or the request is saved in `booking_requests`.
 Configure and verify the booking table and SMTP secrets in Supabase; email is disabled unless `ENABLE_BOOKING_SMTP`
-is set to `true`. If relying on database storage, arrange for the team to monitor saved requests. Check function logs
-for failed delivery or persistence, and verify an end-to-end enquiry in the production environment before launch.
+is set to `true`. The mail profile uses `SMTP_HOST=mail.guecyber.com`, `SMTP_PORT=465` and implicit TLS. Set
+`SMTP_USER` to the sending mailbox and `SMTP_PASS` to that mailbox's password using Supabase secrets; never commit
+the password. Set `BOOKING_TO_EMAIL` to the monitored recipient. Ports 25 and 587 are blocked by Supabase Edge
+Functions. If relying on database storage, arrange for the team to monitor saved requests. Check function logs for
+failed delivery or persistence, and verify an end-to-end enquiry in production before launch.
 
 Currently, two official plugins are available:
 
