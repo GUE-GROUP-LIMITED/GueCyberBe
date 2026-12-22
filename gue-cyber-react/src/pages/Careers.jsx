@@ -15,6 +15,7 @@ import {
   Typography,
 } from "@mui/material";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 import Groups2OutlinedIcon from "@mui/icons-material/Groups2Outlined";
 import GppGoodOutlinedIcon from "@mui/icons-material/GppGoodOutlined";
 import SchoolOutlinedIcon from "@mui/icons-material/SchoolOutlined";
@@ -26,10 +27,6 @@ const ALLOWED_CV_TYPES = [
   "application/msword",
   "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 ];
-
-function sanitizeForPath(value) {
-  return value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-}
 
 async function sendNewApplicationAlert(payload) {
   const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
@@ -226,7 +223,7 @@ export default function Careers() {
 
     const normalizedEmail = formData.email.trim().toLowerCase();
     const fileExtension = cvFile.name.includes(".") ? cvFile.name.split(".").pop().toLowerCase() : "file";
-    const fileName = `${Date.now()}-${sanitizeForPath(normalizedEmail)}.${fileExtension}`;
+    const fileName = `${crypto.randomUUID()}.${fileExtension}`;
     const filePath = `${selectedJob.id}/${fileName}`;
 
     setSubmitting(true);
@@ -457,6 +454,10 @@ export default function Careers() {
                     {t("careers.form.cvHint")}
                   </Typography>
                 </Stack>
+
+                <Typography sx={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>
+                  {t("careers.form.privacyNotice")} <Link to="/privacy" target="_blank" rel="noopener noreferrer">{t("common.privacy")}</Link>.
+                </Typography>
 
                 <DialogActions sx={{ px: 0, pt: 0.5 }}>
                   <Button onClick={closeApplicationDialog} disabled={submitting}>

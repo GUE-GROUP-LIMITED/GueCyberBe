@@ -355,6 +355,7 @@
       "honeypot": "Website",
       "uploadCv": "Upload CV",
       "cvHint": "Accepted: PDF, DOC, DOCX (max 5MB)",
+      "privacyNotice": "Read how we handle applications in our",
       "cancel": "Cancel",
       "submit": "Submit application",
       "submitting": "Submitting...",

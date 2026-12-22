@@ -133,7 +133,7 @@ export default function Contact() {
       nextErrors.preferredDateTime = bookingDateError;
     }
     if (!formData.message.trim()) nextErrors.message = "Please include a short message.";
-    if (!formData.consent) nextErrors.consent = "Please agree to the Privacy Policy before submitting.";
+    if (!formData.consent) nextErrors.consent = "Please acknowledge the Privacy Policy before submitting.";
 
     setErrors(nextErrors);
     return Object.keys(nextErrors).length === 0;
@@ -337,7 +337,7 @@ export default function Contact() {
                       }}
                     />
                     <span>
-                      I agree to the processing of my details and confirm I have read the{' '}
+                      I have read the{' '}
                       <Link to="/privacy">Privacy Policy</Link>.
                     </span>
                   </label>

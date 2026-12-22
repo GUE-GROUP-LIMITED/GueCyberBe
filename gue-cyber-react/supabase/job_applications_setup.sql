@@ -58,11 +58,5 @@ for insert
 to anon, authenticated
 with check (bucket_id = 'candidate-cv');
 
--- Optional: allow authenticated admins to read CV files in-app.
+-- CV access is restricted to the dashboard and service role.
 drop policy if exists "Allow authenticated CV access" on storage.objects;
-
-create policy "Allow authenticated CV access"
-on storage.objects
-for select
-to authenticated
-using (bucket_id = 'candidate-cv');

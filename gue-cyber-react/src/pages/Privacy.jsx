@@ -51,10 +51,18 @@ export default function Privacy() {
       <Box sx={{ py: { xs: 9, md: 13 }, background: "#ffffff" }}>
         <Container maxWidth="lg">
           <Box sx={{ p: { xs: 3, md: 5 }, border: "1px solid var(--border)", borderRadius: 4, boxShadow: "var(--shadow-sm)" }}>
+            <Typography variant="h4" sx={{ mb: 2 }}>Who handles your information</Typography>
+            <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
+              GUE CYBER LIMITED, 1 McElwain Terrace, Newbridge, Co. Kildare, W12 C434, Ireland, is responsible for
+              information collected through this website. Contact us at info@guecyber.com with privacy questions.
+            </Typography>
+
             <Typography variant="h4" sx={{ mb: 2 }}>Information we collect</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
               We collect personal information you choose to provide, including name, email address, organization details,
-              service preferences, and message content submitted through our contact, assessment, or application forms.
+              service preferences, preferred meeting time, and message content submitted through our contact or assessment
+              forms. Job applications may include contact details, a cover letter and a CV. Website usage information is
+              also collected through analytics.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>How we use your data</Typography>
@@ -65,20 +73,24 @@ export default function Privacy() {
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Sharing and processors</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              We use service providers including hosting, database, email, and analytics providers to operate the site
-              and handle submissions.
+              We use Vercel for hosting and website analytics, Supabase for database and file storage, and email
+              services to handle submissions. Where configured, EmailJS may also be used for application alerts.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Retention and rights</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              Retention depends on the purpose of the information and applicable obligations. You may contact us at
-              info@guecyber.com about access, correction, deletion, restriction, or objection.
+              Retention is determined by the time needed to handle your enquiry or application, any ongoing relationship,
+              and applicable legal obligations or claims. You can contact info@guecyber.com to request access, correction,
+              deletion, restriction, or objection; portability and withdrawal of consent may also apply. You have the right
+              to complain to the <a href="https://www.dataprotection.ie/">Irish Data Protection Commission</a> or another
+              applicable supervisory authority.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>Lawful basis</Typography>
             <Typography sx={{ color: "var(--text-muted)", mb: 3 }}>
-              Depending on the context, processing may be based on legitimate interests, steps taken at your request
-              before entering a contract, consent, or legal obligations.
+              Depending on the purpose, processing may be based on legitimate interests in handling enquiries and
+              recruitment, steps taken at your request before entering a contract, consent, or legal obligations. If
+              required form information is not supplied, we may be unable to handle your request or application.
             </Typography>
 
             <Typography variant="h5" sx={{ mb: 1.2 }}>International operations</Typography>

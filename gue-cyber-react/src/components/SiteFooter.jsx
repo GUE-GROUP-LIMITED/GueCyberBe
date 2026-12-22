@@ -44,6 +44,7 @@ export default function SiteFooter() {
             <li><a href="/about">About</a></li>
             <li><a href="https://www.linkedin.com/company/gue-cyber/home/?viewAsMember=true" target="_blank" rel="noreferrer">LinkedIn</a></li>
             <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/cookie-policy">Cookie Policy</a></li>
             <li><a href="/terms">Terms of Service</a></li>
           </ul>
         </div>

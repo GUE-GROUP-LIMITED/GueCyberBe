@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { config } from "../lib/config";
 import { supabase } from "../lib/supabase";
 import { bookingConfirmation } from "../bookingResponse";
@@ -228,6 +229,8 @@ export default function Assessment() {
                   onChange={(e) => setMessage(e.target.value)}
                   rows={4}
                 />
+
+                <p>Read our <Link to="/privacy">Privacy Policy</Link> for information about how we handle your request.</p>
 
                 {submitError ? <p className="assessment-error" role="alert">{submitError}</p> : null}
 
