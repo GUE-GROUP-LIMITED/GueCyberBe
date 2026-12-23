@@ -1,6 +1,53 @@
+import { useEffect, useState } from "react";
 import "./mockupLanding.css";
 
 export default function MockupLanding() {
+  const [threatFeed, setThreatFeed] = useState({ status: "loading" });
+
+  useEffect(() => {
+    let active = true;
+    let refreshTimer;
+    let controller;
+
+    async function refreshFeed() {
+      controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 15000);
+      try {
+        const response = await fetch("https://kuber.guecyber.com/api/public/cisa-kev", {
+          signal: controller.signal,
+          credentials: "omit",
+        });
+        if (!response.ok) throw new Error("Threat feed request failed");
+        const data = await response.json();
+        if (
+          !Array.isArray(data.entries) ||
+          typeof data.updated_at !== "string" ||
+          Number.isNaN(Date.parse(data.updated_at)) ||
+          !data.entries.every((entry) =>
+            typeof entry.id === "string" &&
+            typeof entry.title === "string" &&
+            typeof entry.date_added === "string"
+          )
+        ) {
+          throw new Error("Invalid threat feed response");
+        }
+        if (active) setThreatFeed({ status: "ready", data });
+      } catch {
+        if (active) setThreatFeed({ status: "error" });
+      } finally {
+        clearTimeout(timeout);
+        if (active) refreshTimer = setTimeout(refreshFeed, 300000);
+      }
+    }
+
+    refreshFeed();
+    return () => {
+      active = false;
+      clearTimeout(refreshTimer);
+      controller?.abort();
+    };
+  }, []);
+
   return (
     <div className="mockup-landing">
       <section className="hero">
@@ -141,25 +188,31 @@ export default function MockupLanding() {
               <div className="screen-dot" style={{ background: "#28CA41" }}></div>
               <div className="screen-url">insights.guecyber.com · Dashboard</div>
             </div>
-            <div className="screen-body">
+            <div className="screen-body" aria-live="polite">
               <div style={{ fontFamily: "var(--font-mono)", fontSize: "0.7rem", color: "var(--cyan)", marginBottom: "16px" }}>
-                EXAMPLE THREAT INTELLIGENCE FEED — ILLUSTRATIVE DATA
+                PUBLIC THREAT INTELLIGENCE — CISA KEV CATALOG
               </div>
-              <div className="screen-row"><span className="threat-label">Phishing Campaign Detected</span><span className="threat-badge high">HIGH</span></div>
-              <div className="screen-row"><span className="threat-label">CVE-2025-4421 — Patch Available</span><span className="threat-badge med">MED</span></div>
-              <div className="screen-row"><span className="threat-label">Suspicious Login Attempt</span><span className="threat-badge high">HIGH</span></div>
-              <div className="screen-row"><span className="threat-label">SSL Certificate Expiring — 7d</span><span className="threat-badge med">MED</span></div>
-              <div className="screen-row"><span className="threat-label">Firewall Rules — Last Updated</span><span className="threat-badge low">OK</span></div>
-              <div className="screen-metric">
-                <div>
-                  <div className="metric-val">94</div>
-                  <div className="metric-label">Security Score</div>
-                </div>
-                <div style={{ textAlign: "right" }}>
-                  <div style={{ fontSize: "0.75rem", color: "var(--gray)", fontFamily: "var(--font-mono)" }}>3 Alerts Active</div>
-                  <div style={{ fontSize: "0.7rem", color: "var(--gray)", marginTop: "4px" }}>Example data</div>
-                </div>
-              </div>
+              {threatFeed.status === "loading" && <div className="threat-label">Loading public threat feed…</div>}
+              {threatFeed.status === "error" && <div className="threat-label">Public threat feed temporarily unavailable.</div>}
+              {threatFeed.status === "ready" && (
+                <>
+                  {threatFeed.data.entries.length === 0 && <div className="threat-label">No catalog entries available.</div>}
+                  {threatFeed.data.entries.map((entry) => (
+                    <div className="screen-row" key={entry.id}>
+                      <span className="threat-label"><strong>{entry.id}</strong> — {entry.title}</span>
+                      <span className="threat-label">{entry.date_added}</span>
+                    </div>
+                  ))}
+                  <div className="screen-metric">
+                    <div className="metric-label">
+                      Catalog updated: {threatFeed.data.updated_at.slice(0, 10)}
+                    </div>
+                    <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noreferrer">
+                      Source: CISA KEV
+                    </a>
+                  </div>
+                </>
+              )}
             </div>
           </div>
         </div>
